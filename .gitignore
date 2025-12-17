@@ -1,0 +1,4 @@
+figures/
+data/real/*.bigWig
+pycache/
+*.pyc
